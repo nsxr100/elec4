@@ -1,0 +1,6 @@
+A01;Alice Ramos;IV-BSIT C;79.0
+A02;Bruno Garcia;IV-BSIT C;80.0
+A03;Celine Yu;IV-BSIT C;81.0
+A04;Dario Cruz;IV-BSIT C;82.0
+A05;Eva Santos;IV-BSIT C;83.0
+A06;Kyerbie Adam Bautista;IV-BSIT-C;97.0
