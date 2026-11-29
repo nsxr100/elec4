@@ -1,5 +1,5 @@
-Full name: Adam [ADD YOUR FULL NAME]
+Full name: Kyerbie Adam Bautista
 Section: IV-BSIT C
 Course: ELEC 4 - Python Programming
-Repository: [ADD PUBLIC REPOSITORY URL]
-Merged PR: [ADD MERGED PR URL]
+Repository: https://github.com/nsxr100/elec4
+Merged PR: https://github.com/nsxr100/elec4/pull/1
